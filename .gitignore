@@ -1,0 +1,28 @@
+# Build and package
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+**/node_modules/
+**/dist/
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+**/.settings/
+**/.project
+**/.classpath
+.github/modernize/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Unrelated scratch files
+ads in lab 1.html

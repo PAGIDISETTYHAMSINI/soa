@@ -1,0 +1,18 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: PAYMENT-SERVICE
+
+jwt:
+  secret: ${JWT_SECRET:change-me-local-dev-secret-key-minimum-256-bits-0000000000000000}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+  instance:
+    prefer-ip-address: true
