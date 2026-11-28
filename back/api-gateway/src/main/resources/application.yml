@@ -4,6 +4,11 @@ server:
 spring:
   application:
     name: API-GATEWAY
+  config:
+    import:
+      - optional:file:.env[.properties]
+      - optional:file:../.env[.properties]
+      - optional:file:../../.env[.properties]
   cloud:
     gateway:
       globalcors:

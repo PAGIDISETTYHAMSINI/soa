@@ -4,6 +4,11 @@ server:
 spring:
   application:
     name: PAYMENT-SERVICE
+  config:
+    import:
+      - optional:file:.env[.properties]
+      - optional:file:../.env[.properties]
+      - optional:file:../../.env[.properties]
 
 jwt:
   secret: ${JWT_SECRET:change-me-local-dev-secret-key-minimum-256-bits-0000000000000000}
